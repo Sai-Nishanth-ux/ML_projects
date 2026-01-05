@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+
+# Data files (large)
+*.csv
+*.pkl
+*.h5
+*.model
+*.safetensors
+
+# Logs
+*.log
+app.log
+
+# Local storage
+data/
+
+# Cache
+.cache/
+chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
